@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eze Signatures Footwear Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#faf9f6;color:#222}
+header{background:#171717;color:white;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:25px;letter-spacing:2px}
+header p{color:#d7b77a;margin-bottom:0}
+nav{background:#252525;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+.hero{background:#24211e;color:white;text-align:center;padding:65px 18px}
+.hero h2{font-size:34px;margin:0 0 15px}
+.hero p{color:#ddd;line-height:1.6}
+.btn{display:inline-block;background:#c69b55;color:#171717;padding:13px 22px;text-decoration:none;border:0;border-radius:4px;font-weight:bold;cursor:pointer}
+section{padding:35px 16px}
+h2.section-title{text-align:center;margin-bottom:25px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.product{background:white;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px #ddd;text-align:center;padding-bottom:16px}
+.product img{width:100%;height:145px;object-fit:cover;background:#eee}
+.product h3{font-size:16px;margin:12px 5px}
+.price{color:#a47732;font-weight:bold}
+.product button{margin-top:10px}
+.about{text-align:center;background:#eeeae3;line-height:1.8}
+footer{background:#171717;color:white;text-align:center;padding:25px 12px;line-height:1.8}
+@media(min-width:650px){.products{grid-template-columns:repeat(4,1fr)}.product img{height:210px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>EZE SIGNATURES</h1>
+<p>Step Out in Style</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>Walk With Confidence</h2>
+<p>Discover stylish, quality and affordable footwear<br>for every occasion.</p>
+<a href="#shop" class="btn">SHOP NOW</a>
+</div>
+
+<section id="shop">
+<h2 class="section-title">Our Collection</h2>
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Red sneakers">
+<h3>Classic Sneakers</h3>
+<p class="price">₦25,000</p>
+<button class="btn" onclick="order('Classic Sneakers','₦25,000')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" alt="Women's shoes">
+<h3>Women's Fashion Shoes</h3>
+<p class="price">₦30,000</p>
+<button class="btn" onclick="order('Women Fashion Shoes','₦30,000')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=500" alt="Leather shoes">
+<h3>Classic Leather Shoes</h3>
+<p class="price">₦35,000</p>
+<button class="btn" onclick="order('Classic Leather Shoes','₦35,000')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500" alt="Sports shoes">
+<h3>Sports Sneakers</h3>
+<p class="price">₦28,000</p>
+<button class="btn" onclick="order('Sports Sneakers','₦28,000')">Order Now</button>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About Eze Signatures</h2>
+<p>Welcome to Eze Signatures Footwear Store. We bring you fashionable, quality and affordable footwear to help you look your best and walk with confidence.</p>
+</section>
+
+<section id="contact" style="text-align:center">
+<h2>Ready to Order?</h2>
+<p>Contact us today to place your order.</p>
+<a class="btn" href="https://wa.me/234XXXXXXXXXX">Chat With Us on WhatsApp</a>
+</section>
+
+<footer>
+<strong>EZE SIGNATURES FOOTWEAR STORE</strong>
+<p>Quality • Style • Confidence</p>
+<p>© 2026 Eze Signatures. All rights reserved.</p>
+</footer>
+
+<script>
+function order(name,price){
+let message="Hello Eze Signatures! I want to order "+name+" for "+price;
+window.open("https://wa.me/234XXXXXXXXXX?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+
+</body>
+</html>
